@@ -1,0 +1,80 @@
+text,label
+Login button not clickable on Chrome,UI Bug
+Layout shifts on mobile view after resize,UI Bug
+Text overlaps on small screens,UI Bug
+Images not loading in gallery,UI Bug
+Tooltip hidden behind modal,UI Bug
+Dropdown menu overlaps footer,UI Bug
+Button text not centered,UI Bug
+Text cuts off on smaller screen,UI Bug
+Color contrast poor in dark mode,UI Bug
+Modal not closing on ESC key,UI Bug
+Pagination numbers misaligned,UI Bug
+Profile picture not updating after upload,UI Bug
+Checkbox styling broken on Safari,UI Bug
+Navbar overlaps hero section,UI Bug
+Form validation errors not visible,UI Bug
+
+Slow response when loading dashboard,Performance Bug
+API call takes 30 seconds for large payload,Performance Bug
+App freezes when processing bulk records,Performance Bug
+Memory usage spikes after 10 minutes,Performance Bug
+CPU usage high when sorting table,Performance Bug
+Search results slow with large dataset,Performance Bug
+Dashboard takes 20 seconds to load,Performance Bug
+Scrolling lags on long pages,Performance Bug
+Report generation takes too long,Performance Bug
+Infinite scroll very sluggish,Performance Bug
+Video player buffers frequently,Performance Bug
+Large file upload very slow,Performance Bug
+Cache not being used properly,Performance Bug
+Delayed notifications on mobile,Performance Bug
+Export to CSV takes minutes to finish,Performance Bug
+
+Passwords are stored in plain text,Security Bug
+SQL injection possible on search endpoint,Security Bug
+Session does not expire after logout,Security Bug
+Missing input validation allows script injection,Security Bug
+Rate limiting missing on public API,Security Bug
+Password reset token not expiring,Security Bug
+Sensitive logs exposed in debug mode,Security Bug
+CORS misconfiguration allows data leak,Security Bug
+Unencrypted API responses,Security Bug
+Hardcoded credentials found,Security Bug
+Weak password policy enforced,Security Bug
+JWT tokens not verified correctly,Security Bug
+2FA bypass possible via API,Security Bug
+Logout does not clear session cookies,Security Bug
+Directory listing enabled on server,Security Bug
+
+Need dark mode support,Feature Request
+Add export to CSV for reports,Feature Request
+Integrate Google login option,Feature Request
+Add user role management with permissions,Feature Request
+Support multi-language UI,Feature Request
+Provide PDF export for invoices,Feature Request
+Add calendar integration,Feature Request
+Allow drag-and-drop for tasks,Feature Request
+Enable push notifications,Feature Request
+Provide API documentation portal,Feature Request
+Custom dashboard layouts,Feature Request
+Allow multiple file uploads,Feature Request
+Support offline mode,Feature Request
+Dark theme toggle,Feature Request
+Voice search support,Feature Request
+
+500 error when posting new comment,Backend Bug
+Null pointer exception in payment service,Backend Bug
+Background job fails to retry after error,Backend Bug
+Cannot connect to database intermittently,Backend Bug
+Form submission creates duplicate entries,Backend Bug
+API returns 500 error on /orders,Backend Bug
+Database connection timeout on login,Backend Bug
+Payment service throws null pointer,Backend Bug
+Email service queue stuck,Backend Bug
+Websocket disconnects frequently,Backend Bug
+File service returns corrupted data,Backend Bug
+Search API returning wrong results,Backend Bug
+Scheduled job not executing,Backend Bug
+Redis cache keys not expiring,Backend Bug
+Message queue retry not working,Backend Bug

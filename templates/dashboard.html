@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="glass-card">
+  <h2>Bug/Ticket Classifier</h2>
+  <textarea id="ticketText" rows="4" placeholder="Describe the bug..."></textarea>
+  <button id="predictBtn">Classify</button>
+  <button id="clearBtn">Clear</button>
+
+  <!-- Result -->
+  <div id="result" class="mt-3 d-none">
+    <h4>Prediction: <span id="predLabel"></span></h4>
+    <p>Confidence: <span id="predConf"></span></p>
+    <h5>Top Suggestions</h5>
+    <ul id="topList"></ul>
+  </div>
+
+  <!-- Error -->
+  <div id="error" class="mt-3 d-none">
+    <div class="alert alert-danger"></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}

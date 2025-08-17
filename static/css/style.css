@@ -1,0 +1,132 @@
+/* 🌌 Global Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('../images/login1.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* 🌟 Neon Glass Navbar */
+.glass-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+  z-index: 1000;
+}
+
+.glass-navbar a {
+  color: cyan;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.glass-navbar a:hover {
+  color: white;
+  text-shadow: 0 0 10px cyan, 0 0 20px cyan;
+}
+
+/* Push content below navbar */
+.page-container {
+  margin-top: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* 🌟 Glass Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 30px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+}
+
+/* Inputs + Buttons */
+input, textarea, select {
+  width: 90%;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+button {
+  background: cyan;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: white;
+  color: black;
+  box-shadow: 0 0 20px cyan, 0 0 40px cyan;
+}
+
+/* Neon Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+th {
+  background: rgba(0, 255, 255, 0.3);
+  text-shadow: 0 0 10px cyan;
+}
+
+td {
+  background: rgba(255,255,255,0.05);
+}
+
+/* Status Badges */
+.status-open {
+  color: red;
+  font-weight: bold;
+  text-shadow: 0 0 10px red, 0 0 20px red;
+}
+
+.status-progress {
+  color: yellow;
+  font-weight: bold;
+  text-shadow: 0 0 10px yellow, 0 0 20px yellow;
+}
+
+.status-resolved {
+  color: lime;
+  font-weight: bold;
+  text-shadow: 0 0 10px lime, 0 0 20px lime;
+}

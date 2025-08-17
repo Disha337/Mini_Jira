@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="glass-card">
+  <h2>Report a Bug</h2>
+  <form method="post">
+    <input type="text" name="title" placeholder="Bug Title" required>
+    <textarea name="description" rows="4" placeholder="Bug Description" required></textarea>
+    <input type="text" name="category" placeholder="Category (optional)">
+    <button type="submit">Submit Bug</button>
+  </form>
+</div>
+{% endblock %}
